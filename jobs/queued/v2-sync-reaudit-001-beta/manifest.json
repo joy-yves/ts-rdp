@@ -1,0 +1,30 @@
+{
+  "schema": "cluster_runner_job_v1",
+  "job_id": "v2-sync-reaudit-001-beta",
+  "fleet": "beta",
+  "dry_run": false,
+  "created_at_utc": "2026-12-16T10:21:06Z",
+  "cluster_root": "C:\\cluster",
+  "inputs": {
+    "spec_path": "C:\\cluster\\work\\v2_audit\\bundles\\v2-sync-reaudit-001-beta\\spec.json",
+    "script_path": "C:\\cluster\\work\\v2_audit\\bundles\\v2-sync-reaudit-001-beta\\run_sweep.py",
+    "assertions_path": "C:\\cluster\\work\\v2_audit\\bundles\\v2-sync-reaudit-001-beta\\verify_assertions.py"
+  },
+  "hashes": {
+    "spec_sha256": "2d5847d6b4b497d7bad5a34e39aa444d9ec7a190e8ae47ee292c853ac08ee610",
+    "script_sha256": "233e928aa5c0308f40d95937f8866db1b669924ae8b250b87bfb003f4f82208c",
+    "assertions_sha256": "a5539055537cd8fdace68ebcff0ddfdacc89bb77d55f9f680080296d387278ab"
+  },
+  "target_artifacts": {
+    "results_json": "runner_jobs/completed/v2-sync-reaudit-001-beta/RESULTS.json",
+    "report_md": "runner_jobs/completed/v2-sync-reaudit-001-beta/REPORT.md"
+  },
+  "dispatch": {
+    "mode": "gitops_queue_manifest_only",
+    "config_path": "C:\\cluster\\mcp_tools\\runner_config.json",
+    "worktree_path": "C:\\cluster\\runner_stage\\worktrees\\beta-jobs",
+    "git_remote": "https://github.com/joy-yves/ts-rdp.git",
+    "git_branch": "quant/jobs",
+    "commit_message": "dispatch(beta): v2-sync-reaudit-001-beta"
+  }
+}
