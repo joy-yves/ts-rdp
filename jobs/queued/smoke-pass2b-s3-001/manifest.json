@@ -1,0 +1,30 @@
+{
+  "schema": "cluster_runner_job_v1",
+  "job_id": "smoke-pass2b-s3-001",
+  "fleet": "beta",
+  "dry_run": false,
+  "created_at_utc": "2026-12-16T01:07:13Z",
+  "cluster_root": "C:\\cluster",
+  "inputs": {
+    "spec_path": "C:\\cluster\\runner_jobs\\smoke_pass2b_s3\\spec.json",
+    "script_path": "C:\\cluster\\runner_jobs\\smoke_pass2b_s3\\run_sweep.py",
+    "assertions_path": "C:\\cluster\\runner_jobs\\smoke_pass2b_s3\\verify_assertions.py"
+  },
+  "hashes": {
+    "spec_sha256": "26ecf276b6e58d1575f675ced355b1f67fda9e07d37d620cf4380f6dd035310c",
+    "script_sha256": "69cd6fddb03085832ae8419d0a7fe61795b32ebab11285b56e53e2ae99842f49",
+    "assertions_sha256": "441263cac92add6df91c309cc02718f01fa3035c608f3387fc16a7a18c615615"
+  },
+  "target_artifacts": {
+    "results_json": "runner_jobs/completed/smoke-pass2b-s3-001/RESULTS.json",
+    "report_md": "runner_jobs/completed/smoke-pass2b-s3-001/REPORT.md"
+  },
+  "dispatch": {
+    "mode": "gitops_queue_manifest_only",
+    "config_path": "C:\\cluster\\mcp_tools\\runner_config.json",
+    "worktree_path": "C:\\cluster\\runner_stage\\worktrees\\beta-jobs",
+    "git_remote": "https://github.com/joy-yves/ts-rdp.git",
+    "git_branch": "quant/jobs",
+    "commit_message": "dispatch(beta): smoke-pass2b-s3-001"
+  }
+}
