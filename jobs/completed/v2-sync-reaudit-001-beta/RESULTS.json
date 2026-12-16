@@ -1,0 +1,220 @@
+{
+  "job_id": "v2-sync-reaudit-001-beta",
+  "status": "passed",
+  "started_at_utc": "2026-12-16T10:21:48Z",
+  "root": "/home/runner/work/ts-rdp/ts-rdp",
+  "events": [],
+  "hash_check": {
+    "spec.json": {
+      "ok": true,
+      "expected": "2d5847d6b4b497d7bad5a34e39aa444d9ec7a190e8ae47ee292c853ac08ee610",
+      "actual": "2d5847d6b4b497d7bad5a34e39aa444d9ec7a190e8ae47ee292c853ac08ee610"
+    },
+    "run_sweep.py": {
+      "ok": true,
+      "expected": "233e928aa5c0308f40d95937f8866db1b669924ae8b250b87bfb003f4f82208c",
+      "actual": "233e928aa5c0308f40d95937f8866db1b669924ae8b250b87bfb003f4f82208c"
+    },
+    "verify_assertions.py": {
+      "ok": true,
+      "expected": "a5539055537cd8fdace68ebcff0ddfdacc89bb77d55f9f680080296d387278ab",
+      "actual": "a5539055537cd8fdace68ebcff0ddfdacc89bb77d55f9f680080296d387278ab"
+    }
+  },
+  "work_dir": "/home/runner/work/ts-rdp/ts-rdp/jobs/work/v2-sync-reaudit-001-beta",
+  "sweep": {
+    "cmd": [
+      "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+      "/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py",
+      "--spec",
+      "/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/spec.json",
+      "--out",
+      "/home/runner/work/ts-rdp/ts-rdp/jobs/work/v2-sync-reaudit-001-beta"
+    ],
+    "returncode": 0,
+    "timed_out": false,
+    "stdout": "{\"errors\": [], \"parity\": true}\n",
+    "stderr": "ill be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/run_sweep.py:673: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.\n  g = up[[\"notional\", \"depth\"]].join(dn[[\"notional\", \"depth\"]], rsuffix=\"_b\", how=\"inner\").sort_index()\n",
+    "started_at_utc": "2026-12-16T10:21:48Z",
+    "finished_at_utc": "2026-12-16T10:34:40Z"
+  },
+  "verification": {
+    "cmd": [
+      "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+      "/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/verify_assertions.py",
+      "--spec",
+      "/home/runner/work/ts-rdp/ts-rdp/jobs/queued/v2-sync-reaudit-001-beta/spec.json",
+      "--work-dir",
+      "/home/runner/work/ts-rdp/ts-rdp/jobs/work/v2-sync-reaudit-001-beta",
+      "--results",
+      "/home/runner/work/ts-rdp/ts-rdp/jobs/completed/v2-sync-reaudit-001-beta/RESULTS.json"
+    ],
+    "returncode": 0,
+    "timed_out": false,
+    "stdout": "ASSERTIONS OK\n",
+    "stderr": "",
+    "started_at_utc": "2026-12-16T10:34:40Z",
+    "finished_at_utc": "2026-12-16T10:34:40Z"
+  },
+  "verify_output": {
+    "assertions": {
+      "spec_sha256_echoed": true,
+      "script_is_dispatched_version": true,
+      "parity_all_pass": true,
+      "truncation_test": true,
+      "no_feature_timestamp_after_T": true,
+      "no_errors": true,
+      "all_experiments_present": true,
+      "placebo_ci_contains_zero": true,
+      "full_sample": true,
+      "compact": true
+    },
+    "audit": {
+      "script_sha256": "233e928aa5c0308f40d95937f8866db1b669924ae8b250b87bfb003f4f82208c",
+      "errors": {},
+      "job_id": "v2-sync-reaudit-001-beta",
+      "spec_sha256": "2d5847d6b4b497d7bad5a34e39aa444d9ec7a190e8ae47ee292c853ac08ee610",
+      "fleet": "beta",
+      "experiments": "E4 E7 E8 M1 PLACEBO",
+      "smoke": null,
+      "calendar_events": 445,
+      "conventions": [
+        "bp net of fees; n_sync counts every sync bar and unfilled legs earn 0 (spec.stats)",
+        "CIs: 10000-draw UTC-day cluster bootstrap; K1 and K6 use the one-sided lower 95% (alpha_one_sided 0.05)",
+        "F1 is evaluated only on F0-filled legs (spec.data.aggTrades_scope), $10k per leg",
+        "Holm inputs use F1: oos_a+oos_b for E2/E3/E5/E6 (paired delta) and E7; sealed_x for E8",
+        "24 h after each split boundary is embargoed; expanding medians use strictly earlier events",
+        "unscheduled 2020 FOMC actions are never used"
+      ],
+      "results": {
+        "parity": {
+          "pass": true,
+          "rows": [
+            "sync_2020|83|83|PASS",
+            "sync_2021|118|118|PASS",
+            "sync_2022|84|84|PASS",
+            "sync_2023|57|57|PASS",
+            "sync_2024|49|49|PASS",
+            "sync_2025|47|47|PASS",
+            "sync_2026|27|27|PASS",
+            "solo_2020|229|229|PASS",
+            "solo_2021|290|290|PASS",
+            "solo_2022|164|164|PASS",
+            "solo_2023|110|110|PASS",
+            "solo_2024|80|80|PASS",
+            "solo_2025|60|60|PASS",
+            "solo_2026|39|39|PASS",
+            "sync_2022_F0_filled_events|57|57|PASS",
+            "sync_2022_F0_mean_net_bp|-15.9+-0.5|-15.924|PASS",
+            "macro_2022_0830ET_sync_events|6|6|PASS"
+          ]
+        },
+        "truncation_test": {
+          "events": 40,
+          "max_abs_z_diff": 9.6e-12,
+          "pass": true
+        },
+        "E4": {
+          "status": "exploratory",
+          "qc_fail_share": 0.423,
+          "abort_limit": 0.4,
+          "events": 182,
+          "aborted": true
+        },
+        "E7": {
+          "oos_ab_net": "F1|214|-34.9|-62.0|-10.2|-57.5|0.9945",
+          "fill_overstatement": "0.014",
+          "legs_without_funding_data": 28
+        },
+        "E8": {
+          "sealed_x_net": "F1|240|45.7|27.1|65.7|29.8|0.0001",
+          "fill_overstatement": "0.011",
+          "min_mean_bp": 30,
+          "mean_ok": true
+        },
+        "M1": {
+          "cols": "split|fill|n|mean|ci_lo|ci_hi|lo95_1s|p|n_filled|perp_leg_closure_pct|basis_closure_pct|n_gap|n_weekend",
+          "rows": [
+            "dev|F0|248|-0.4|-12.8|10.5|-10.7|0.5410|117|61.7|39.4|96|16",
+            "dev|F1|248|-1.4|-13.6|9.4|-11.6|0.5981|114|61.7|39.4|96|16",
+            "test|F0|142|-1.0|-8.0|6.2|-6.8|0.6129|53|154.1|85.0|66|11",
+            "test|F1|142|-1.7|-8.4|5.2|-7.2|0.6950|51|154.1|85.0|66|11"
+          ],
+          "blackout_drops": {
+            "session": 47,
+            "macro": 32
+          },
+          "pass_test_F1": false,
+          "closure_def": "gap = ln(perp/anchor) minus its prior-24h median, negative gaps only; perp leg = sum ln(C[i+12]/C[i]) / sum -gap(T)"
+        },
+        "PLACEBO": {
+          "def": "gross C[i+12]/C[i]-1 at z5<=-4, entry at the trigger close",
+          "cols": "symbol|n|mean|ci_lo|ci_hi|lo95_1s|p",
+          "rows": [
+            "Jump10|934|0.1|-0.8|1.1|-0.6|0.3781",
+            "Jump25|845|0.1|-2.4|2.5|-2.0|0.4921",
+            "Jump50|279|2.3|-6.3|10.9|-5.0|0.2937",
+            "Jump100|884|-8.2|-17.3|1.1|-15.9|0.9608",
+            "pooled|2942|-2.2|-5.2|0.8|-4.8|0.9165"
+          ],
+          "months_read": {
+            "Jump10": 68,
+            "Jump25": 68,
+            "Jump50": 22,
+            "Jump100": 68
+          },
+          "ci_contains_zero": true
+        },
+        "holm": {
+          "family": "E2 E3 E5 E6 E7 E8",
+          "raw_p": {
+            "E7": 0.9945,
+            "E8": 0.0001
+          },
+          "bonferroni_bound": {
+            "E7": 1.0,
+            "E8": 0.0006
+          },
+          "note": "family spans both fleets: run --merge on both RESULTS.json for exact Holm p-values"
+        }
+      },
+      "tables": {
+        "perf": {
+          "cols": "exp|fill|split|n_sync|mean_all|ci_lo|ci_hi|lo95_1s|p|n_filled|mean_filled|ex_top5_mean_all",
+          "rows": [
+            "E7|F0|burn_in|38|-7.7|-60.8|41.0|-51.4|0.6259|24|-12.2|-42.9",
+            "E7|F0|dev_inspected|88|6.8|-21.6|36.2|-17.2|0.3181|57|10.5|-13.4",
+            "E7|F0|oos_a|133|-38.7|-63.7|-12.9|-59.4|0.9988|80|-64.3|-54.2",
+            "E7|F0|oos_b_baseline_tuned|81|-28.1|-87.7|21.1|-77.6|0.8440|51|-44.6|-58.6",
+            "E7|F0|oos_ab|214|-34.7|-61.7|-10.0|-57.2|0.9941|131|-56.6|-47.7",
+            "E7|F1|burn_in|38|-8.6|-60.9|40.1|-51.9|0.6385|23|-14.2|-43.8",
+            "E7|F1|dev_inspected|88|4.8|-22.9|33.9|-18.7|0.3655|56|7.5|-14.7",
+            "E7|F1|oos_a|133|-39.0|-64.3|-13.3|-60.0|0.9987|80|-64.9|-54.6",
+            "E7|F1|oos_b_baseline_tuned|81|-28.1|-87.7|21.1|-77.6|0.8440|51|-44.6|-58.6",
+            "E7|F1|oos_ab|214|-34.9|-62.0|-10.2|-57.5|0.9945|131|-57.0|-48.0",
+            "E8|F0|sealed_x|240|47.0|28.4|67.1|30.8|0.0001|148|76.2|33.9",
+            "E8|F1|sealed_x|240|45.7|27.1|65.7|29.8|0.0001|146|75.1|32.6"
+          ]
+        },
+        "years": [
+          "E7|F1|2020:-8.6 2021:-51.4 2022:4.8 2023:-0.1 2024:-32.0 2025:-56.8 2026:-3.8",
+          "E8|F1|2020:20.9 2021:92.2 2022:50.5 2023:49.9 2024:35.0 2025:4.0 2026:15.7"
+        ]
+      },
+      "max_feature_ts_minus_T_ms": {
+        "book_depth": 0,
+        "metals_anchor_bar_close": 0
+      },
+      "notes": [],
+      "data": {
+        "downloaded": 3188,
+        "cached": 0,
+        "missing": 504,
+        "checksum_fail": 0,
+        "bytes": 15217161925
+      },
+      "minutes": 12.8
+    }
+  },
+  "finished_at_utc": "2026-12-16T10:34:40Z"
+}
