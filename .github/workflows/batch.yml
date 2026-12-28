@@ -1,0 +1,82 @@
+name: batch
+
+on:
+  push:
+    branches: ['runner/batch']
+    paths: ['tickets/**']
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      tickets: ${{ steps.list.outputs.tickets }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: list
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          # --no-renames: empty files are identical, so rename detection would hide new tickets
+          if [[ "$BEFORE" =~ ^0+$ ]]; then
+            added="$(git diff-tree --root --no-commit-id -r --no-renames --name-only --diff-filter=A "$AFTER" -- tickets/)"
+          else
+            git cat-file -e "${BEFORE}^{commit}" 2>/dev/null || git fetch -q --depth=1 origin "$BEFORE"
+            added="$(git diff --no-renames --name-only --diff-filter=A "$BEFORE" "$AFTER" -- tickets/)"
+          fi
+          json="$(printf '%s\n' "$added" | { grep -E '^tickets/[0-9a-f]{32}$' || true; } | jq -R . | jq -cs .)"
+          echo "tickets=$json" >> "$GITHUB_OUTPUT"
+
+  run:
+    needs: plan
+    if: needs.plan.outputs.tickets != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        ticket: ${{ fromJSON(needs.plan.outputs.tickets) }}
+    env:
+      BATCH_ROLE_ARN: ${{ secrets.BATCH_ROLE_ARN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q -r requirements.txt
+      - name: credentials (role)
+        if: env.BATCH_ROLE_ARN != ''
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.BATCH_ROLE_ARN }}
+          aws-region: ${{ secrets.BATCH_REGION }}
+          role-duration-seconds: 21600
+          role-session-name: batch
+          mask-aws-account-id: true
+      - name: credentials (keys)
+        if: env.BATCH_ROLE_ARN == ''
+        env:
+          KEY_ID: ${{ secrets.BATCH_KEY_ID }}
+          KEY_SECRET: ${{ secrets.BATCH_KEY_SECRET }}
+          REGION_NAME: ${{ secrets.BATCH_REGION }}
+        run: |
+          {
+            echo "AWS_ACCESS_KEY_ID=$KEY_ID"
+            echo "AWS_SECRET_ACCESS_KEY=$KEY_SECRET"
+            echo "AWS_DEFAULT_REGION=$REGION_NAME"
+          } >> "$GITHUB_ENV"
+      - name: run
+        env:
+          TICKET_PATH: ${{ matrix.ticket }}
+          BATCH_BUCKET: ${{ secrets.BATCH_BUCKET }}
+        run: |
+          TICKET="$(basename "$TICKET_PATH")"
+          python runner.py "$TICKET"
